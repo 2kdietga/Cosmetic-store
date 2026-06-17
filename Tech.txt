@@ -1,0 +1,242 @@
+CONG NGHE SU DUNG CHO WEBSITE CHANGSTORE
+Uu tien Django vi hien tai da quen framework Django
+
+1. Dinh huong cong nghe tong the
+
+1. ChangStore giai doan dau nen xay dung theo mo hinh monolith voi Django.
+2. Ly do: nhanh ra san pham, de quan ly, co san Django Admin, phu hop voi website catalog san pham va admin quan tri.
+3. Giai doan dau khong nen tach frontend/backend qua phuc tap neu chua can.
+4. Django se xu ly ca backend, render trang HTML, admin, database model, form va authentication.
+5. Khi website lon hon, co the mo rong them Django REST Framework de lam API cho mobile app hoac frontend rieng.
+
+2. Stack de xuat cho giai doan 1
+
+6. Backend chinh: Django.
+7. Ngon ngu: Python.
+8. Template frontend: Django Templates.
+9. CSS: Tailwind CSS hoac Bootstrap.
+10. JavaScript: vanilla JavaScript hoac Alpine.js cho cac tuong tac nho.
+11. Database local/dev: SQLite trong giai doan hoc va demo nhanh.
+12. Database production: PostgreSQL.
+13. Admin: Django Admin, tuy bien lai giao dien va field de quan tri san pham de hon.
+14. Upload anh: ban dau dung Django Media Files, sau do nang cap Cloudinary hoac S3.
+15. Static files: WhiteNoise cho trien khai don gian.
+16. Hosting ban dau: Render, Railway, PythonAnywhere hoac VPS.
+
+3. Ly do chon Django
+
+17. Django co san he thong admin rat manh, phu hop voi yeu cau admin quan ly san pham.
+18. Django ORM giup thiet ke database bang Python model, de doc va de bao tri.
+19. Django co san authentication, permission va session.
+20. Django co san form, validation va security middleware.
+21. Django phu hop voi website can SEO vi render HTML tu server.
+22. Django giup phat trien nhanh giai doan 1 ma khong can build frontend phuc tap.
+23. Sau nay Django van co the mo rong thanh API backend neu can.
+
+4. Kien truc ung dung de xuat
+
+24. Tao project Django ten changstore.
+25. Tao app products de quan ly san pham, danh muc, thuong hieu va anh san pham.
+26. Tao app pages de quan ly trang chu, gioi thieu, lien he va chinh sach.
+27. Tao app blog neu muon co bai viet tu van skincare.
+28. Tao app contacts de luu form khach de lai thong tin mua hang.
+29. Tao app core de chua setting dung chung, context processors, helpers va layout chung.
+30. Ban dau co the chua can app orders vi giai doan 1 chua xu ly don hang day du.
+31. Khi sang giai doan 2, them app orders de quan ly gio hang va don hang co ban.
+32. Khi sang giai doan 3, them app payments va shipping neu can.
+
+5. Cau truc thu muc de xuat
+
+33. changstore/ la thu muc project chinh.
+34. config/ chua settings, urls, wsgi, asgi.
+35. apps/products/ chua model, view, form, admin, urls cho san pham.
+36. apps/pages/ chua view va template cho trang tinh.
+37. apps/contacts/ chua form lien he mua hang.
+38. apps/blog/ chua bai viet tu van neu can.
+39. templates/ chua base.html va cac template dung chung.
+40. static/ chua CSS, JavaScript, icons va file tinh.
+41. media/ chua anh upload trong moi truong local.
+42. requirements.txt hoac pyproject.toml chua danh sach package.
+43. .env chua bien moi truong nhu SECRET_KEY, DEBUG, DATABASE_URL.
+
+6. Database giai doan 1
+
+44. Dung SQLite khi phat trien local de nhanh va don gian.
+45. Dung PostgreSQL khi dua len production de on dinh va de mo rong.
+46. Bang Category de quan ly danh muc san pham.
+47. Bang Brand de quan ly thuong hieu Han Quoc.
+48. Bang Product de quan ly san pham.
+49. Bang ProductImage de quan ly nhieu anh cho mot san pham.
+50. Bang Banner de quan ly banner trang chu.
+51. Bang ContactRequest de luu khach de lai thong tin mua hang.
+52. Bang Post de luu bai viet tu van neu lam blog.
+53. Bang SiteSetting de luu hotline, Zalo, Facebook, email, dia chi.
+
+7. Model san pham nen co
+
+54. Product.name: ten san pham.
+55. Product.slug: duong dan than thien SEO.
+56. Product.sku: ma san pham.
+57. Product.brand: lien ket Brand.
+58. Product.category: lien ket Category.
+59. Product.short_description: mo ta ngan.
+60. Product.description: mo ta chi tiet.
+61. Product.ingredients: thanh phan noi bat.
+62. Product.usage: cach dung.
+63. Product.skin_types: loai da phu hop.
+64. Product.skin_concerns: van de da phu hop.
+65. Product.volume: dung tich.
+66. Product.origin: xuat xu.
+67. Product.price: gia ban.
+68. Product.sale_price: gia khuyen mai.
+69. Product.stock_quantity: so luong ton kho.
+70. Product.is_active: san pham co hien thi hay khong.
+71. Product.is_best_seller: co phai best seller hay khong.
+72. Product.is_new_arrival: co phai san pham moi hay khong.
+73. Product.is_featured: co phai san pham noi bat hay khong.
+74. Product.is_on_sale: co phai san pham dang sale hay khong.
+75. Product.created_at va updated_at: ngay tao va ngay cap nhat.
+
+8. Frontend giai doan 1
+
+76. Dung Django Templates de render HTML.
+77. Dung base.html cho layout chung: header, footer, menu, search.
+78. Dung template rieng cho trang chu.
+79. Dung template rieng cho danh sach san pham.
+80. Dung template rieng cho chi tiet san pham.
+81. Dung template rieng cho best seller, san pham moi, khuyen mai.
+82. Dung template rieng cho thuong hieu va danh muc.
+83. Dung Tailwind CSS neu muon giao dien hien dai va tuy bien nhanh.
+84. Dung Bootstrap neu muon lam nhanh hon va it can tuy bien CSS.
+85. De xuat: neu quen CSS co ban, dung Bootstrap truoc se nhanh hon.
+86. Neu muon giao dien dep, rieng va hien dai hon, dung Tailwind CSS.
+87. JavaScript chi dung cho menu mobile, filter, image gallery va cac tuong tac nho.
+
+9. Admin giai doan 1
+
+88. Dung Django Admin lam admin chinh trong phien ban dau.
+89. Tuy bien list_display de admin xem nhanh ten san pham, gia, thuong hieu, danh muc, ton kho, active, best seller, sale.
+90. Tuy bien list_filter theo danh muc, thuong hieu, active, best seller, new, sale.
+91. Tuy bien search_fields theo ten san pham, SKU, thuong hieu.
+92. Dung prepopulated_fields de tu tao slug tu ten san pham.
+93. Dung inline admin de upload nhieu anh trong trang sua san pham.
+94. Dung fieldsets de chia form san pham thanh nhom: thong tin chinh, gia, noi dung, SEO, trang thai.
+95. Sau nay neu Django Admin khong du dep, co the xay admin rieng bang Django view hoac React.
+
+10. Tim kiem, loc va sap xep
+
+96. Giai doan dau dung Django ORM filter.
+97. Tim kiem theo ten san pham, mo ta ngan, SKU va ten thuong hieu.
+98. Loc theo category slug.
+99. Loc theo brand slug.
+100. Loc theo khoang gia.
+101. Loc theo is_best_seller, is_new_arrival, is_on_sale.
+102. Sap xep theo moi nhat, gia tang dan, gia giam dan, ten A-Z.
+103. Sau nay khi san pham nhieu, co the dung PostgreSQL full-text search hoac Meilisearch.
+
+11. Anh san pham
+
+104. Ban dau co the dung ImageField cua Django.
+105. Can cai Pillow de xu ly upload anh.
+106. Local luu anh trong media/products/.
+107. Production nen dung Cloudinary neu muon cau hinh nhanh.
+108. Neu dung VPS rieng, co the luu media tren server nhung phai backup can than.
+109. Anh nen duoc toi uu kich thuoc truoc khi upload.
+110. Nen dung WebP cho anh san pham neu co the.
+111. Can co anh dai dien rieng va nhieu anh phu cho trang chi tiet.
+
+12. Package Python de xuat
+
+112. django: framework chinh.
+113. pillow: ho tro ImageField va xu ly anh.
+114. django-environ: doc bien moi truong tu file .env.
+115. whitenoise: phuc vu static files khi deploy don gian.
+116. psycopg[binary] hoac psycopg2-binary: ket noi PostgreSQL.
+117. django-ckeditor hoac django-tinymce: editor noi dung mo ta san pham va bai viet neu can.
+118. django-debug-toolbar: ho tro debug khi phat trien local.
+119. cloudinary va django-cloudinary-storage: neu dung Cloudinary de luu anh.
+120. gunicorn: chay app Django tren production Linux.
+
+13. Bao mat
+
+121. SECRET_KEY phai dat trong .env, khong ghi truc tiep vao code.
+122. DEBUG=False tren production.
+123. Cau hinh ALLOWED_HOSTS dung domain that.
+124. Bat CSRF protection cho form.
+125. Dung Django authentication cho admin.
+126. Tao tai khoan admin voi mat khau manh.
+127. Khong public trang admin voi mat khau yeu.
+128. Dung HTTPS khi deploy production.
+129. Cau hinh SECURE_SSL_REDIRECT neu server da co HTTPS.
+130. Backup database dinh ky.
+
+14. SEO co ban
+
+131. Dung slug cho product, category, brand va post.
+132. Them meta title va meta description cho san pham neu co thoi gian.
+133. Moi trang san pham can co title rieng.
+134. Anh san pham can co alt text.
+135. Tao sitemap.xml bang django.contrib.sitemaps.
+136. Tao robots.txt.
+137. Dung server-side rendering cua Django Templates de Google doc noi dung de hon.
+
+15. Testing
+
+138. Viet test model co ban cho Product, Category, Brand.
+139. Viet test view trang danh sach san pham.
+140. Viet test view trang chi tiet san pham.
+141. Viet test filter best seller, new, sale.
+142. Kiem tra admin co the them sua san pham.
+143. Kiem tra form lien he mua hang.
+144. Test mobile bang trinh duyet that hoac devtools.
+
+16. Development workflow
+
+145. Dung Git de quan ly source code.
+146. Tao virtual environment rieng cho Python.
+147. Cai package qua requirements.txt.
+148. Dung migration cua Django de quan ly database schema.
+149. Tao superuser de dang nhap Django Admin.
+150. Nhap du lieu mau bang admin hoac fixture.
+151. Chay server local bang python manage.py runserver.
+152. Truoc khi deploy, chay python manage.py check.
+153. Truoc khi deploy, chay migration tren database production.
+154. Truoc khi deploy, chay collectstatic.
+
+17. Deployment de xuat
+
+155. Phuong an de nhat: Render hoac Railway voi PostgreSQL managed.
+156. Phuong an hoc va demo nhanh: PythonAnywhere.
+157. Phuong an linh hoat hon: VPS Ubuntu, Nginx, Gunicorn, PostgreSQL.
+158. Static files: WhiteNoise hoac Nginx.
+159. Media files: Cloudinary de tranh phuc tap backup anh tren server.
+160. Domain tro ve hosting sau khi deploy on dinh.
+161. Bat HTTPS bang hosting provider hoac Let's Encrypt.
+
+18. Lo trinh nang cap sau nay
+
+162. Giai doan 2 them app orders de co gio hang va don hang co ban.
+163. Giai doan 2 them model Cart, CartItem, Order, OrderItem.
+164. Giai doan 2 them trang admin quan ly don hang.
+165. Giai doan 3 them thanh toan COD, chuyen khoan QR, VNPay, MoMo hoac ZaloPay.
+166. Giai doan 3 them shipping fee va don vi van chuyen.
+167. Giai doan 4 them review san pham, wishlist, coupon, tich diem.
+168. Khi can frontend rieng, them Django REST Framework.
+169. Khi can SPA hoac mobile app, dung Django lam API backend va React/Next.js lam frontend.
+170. Khi luu luong tang, them cache Redis va toi uu query database.
+
+19. Lua chon cuoi cung cho ban dau
+
+171. De xuat chon Django + Django Templates + Bootstrap hoac Tailwind + PostgreSQL.
+172. Neu muon lam nhanh va chac: Django + Django Templates + Bootstrap + SQLite local + PostgreSQL production.
+173. Neu muon giao dien hien dai hon: Django + Django Templates + Tailwind CSS + PostgreSQL.
+174. Admin dung Django Admin trong giai doan dau.
+175. Anh san pham dung Django Media local khi dev, Cloudinary khi deploy.
+176. Chua can React, Next.js hay API rieng trong giai doan 1.
+177. Chi nen them Django REST Framework khi co nhu cau app mobile, frontend rieng hoac tich hop ben ngoai.
+
+20. Ket luan
+
+178. Voi muc tieu hien tai cua ChangStore, Django la lua chon hop ly nhat.
+179. Django giup lam nhanh website xem san pham, best seller, san pham moi, khuyen mai va admin quan tri.
+180. Stack nay giam do phuc tap ban dau nhung van du kha nang mo rong sang don hang, thanh toan va giao hang sau nay.

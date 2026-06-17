@@ -1,0 +1,23 @@
+# SQLite deployment for temporary/free demo.
+# Warning: Render Free filesystem is ephemeral. Data written after deploy can be lost
+# on restart/redeploy. Use PostgreSQL later when Chang Store has real orders/products.
+services:
+  - type: web
+    name: changstore
+    runtime: python
+    plan: free
+    buildCommand: "bash build.sh"
+    startCommand: "gunicorn config.wsgi:application"
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: WEB_CONCURRENCY
+        value: 1
+      - key: PYTHON_VERSION
+        value: 3.10.10
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} - Chang Store{% endblock %}
+
+{% block content %}
+<section class="py-8">
+  <div class="cs-container">
+    <div class="max-w-3xl rounded-2xl border border-brand-100 bg-white p-7 leading-8 text-stone-600 shadow-sm shadow-brand-900/5">
+      <h1 class="mb-5 text-2xl font-semibold text-brand-900">{{ page.title }}</h1>
+      {{ page.content|linebreaks }}
+    </div>
+  </div>
+</section>
+{% endblock %}

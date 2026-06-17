@@ -1,0 +1,60 @@
+<form class="grid gap-4" method="get">
+  <label class="grid gap-2">
+    <span class="text-sm font-semibold text-stone-700">Tìm kiếm</span>
+    <input class="cs-input" type="search" name="q" value="{{ filters.q }}" placeholder="Tên sản phẩm, SKU...">
+  </label>
+
+  <label class="grid gap-2">
+    <span class="text-sm font-semibold text-stone-700">Danh mục</span>
+    <select class="cs-input" name="category">
+      <option value="">Tất cả</option>
+      {% for category in categories %}
+        <option value="{{ category.slug }}" {% if filters.category == category.slug %}selected{% endif %}>
+          {{ category.name }}{% if category.active_product_count is not None %} ({{ category.active_product_count }}){% endif %}
+        </option>
+      {% endfor %}
+    </select>
+  </label>
+
+  <label class="grid gap-2">
+    <span class="text-sm font-semibold text-stone-700">Thương hiệu</span>
+    <select class="cs-input" name="brand">
+      <option value="">Tất cả</option>
+      {% for brand in brands %}
+        <option value="{{ brand.slug }}" {% if filters.brand == brand.slug %}selected{% endif %}>{{ brand.name }}</option>
+      {% endfor %}
+    </select>
+  </label>
+
+  <label class="grid gap-2">
+    <span class="text-sm font-semibold text-stone-700">Loại da</span>
+    <select class="cs-input" name="skin_type">
+      <option value="">Tất cả</option>
+      {% for value, label in skin_types %}
+        <option value="{{ value }}" {% if filters.skin_type == value %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+  </label>
+
+  <label class="grid gap-2">
+    <span class="text-sm font-semibold text-stone-700">Trạng thái</span>
+    <select class="cs-input" name="status">
+      <option value="">Tất cả</option>
+      <option value="best-seller" {% if filters.status == "best-seller" %}selected{% endif %}>Best seller</option>
+      <option value="new" {% if filters.status == "new" %}selected{% endif %}>Sản phẩm mới</option>
+      <option value="sale" {% if filters.status == "sale" %}selected{% endif %}>Khuyến mãi</option>
+    </select>
+  </label>
+
+  <label class="grid gap-2">
+    <span class="text-sm font-semibold text-stone-700">Sắp xếp</span>
+    <select class="cs-input" name="sort">
+      <option value="-created_at">Mới nhất</option>
+      <option value="price" {% if filters.sort == "price" %}selected{% endif %}>Giá thấp đến cao</option>
+      <option value="-price" {% if filters.sort == "-price" %}selected{% endif %}>Giá cao đến thấp</option>
+      <option value="name" {% if filters.sort == "name" %}selected{% endif %}>Tên A-Z</option>
+    </select>
+  </label>
+
+  <button class="cs-btn-primary w-full" type="submit">Áp dụng bộ lọc</button>
+</form>

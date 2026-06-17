@@ -1,0 +1,90 @@
+{% load static %}
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Chang Store{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+<body class="min-h-screen bg-cream text-ink antialiased">
+  <header class="sticky top-0 z-50 border-b border-brand-100/80 bg-cream/95 backdrop-blur-xl">
+    <div class="hidden border-b border-brand-100/70 bg-white/65 sm:block">
+      <div class="cs-container flex min-h-9 items-center justify-between gap-4 text-xs font-medium text-stone-600">
+        <p>Mỹ phẩm Hàn Quốc chọn lọc, tư vấn dễ hiểu, thông tin rõ ràng.</p>
+        <div class="ml-auto flex items-center gap-4">
+          <span>Hotline: {{ site_settings.hotline|default:"Đang cập nhật" }}</span>
+          <a class="font-semibold text-brand-700 hover:text-brand-900" href="{% url 'pages:contact' %}">Liên hệ</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-container grid gap-3 py-3 lg:grid-cols-[260px_minmax(320px,1fr)_auto] lg:items-center lg:py-4">
+      <div class="flex items-center justify-between gap-3">
+        <a class="flex min-w-0 items-center gap-3" href="{% url 'products:home' %}">
+          <img class="h-12 w-12 shrink-0 rounded-full object-cover shadow-lg shadow-brand-900/10 lg:h-14 lg:w-14" src="{% static 'img/logo.png' %}" alt="Chang Store">
+          <span class="min-w-0">
+            <strong class="block truncate text-base font-semibold leading-tight text-brand-900 lg:text-lg">{{ site_settings.site_name|default:"Chang Store" }}</strong>
+            <small class="block truncate text-xs text-stone-500 lg:text-sm">{{ site_settings.tagline|default:"Mỹ phẩm Hàn Quốc chọn lọc" }}</small>
+          </span>
+        </a>
+        <a class="cs-btn-primary min-h-10 px-4 text-xs lg:hidden" href="{% url 'pages:contact' %}">Tư vấn</a>
+      </div>
+
+      <form class="relative" action="{% url 'products:product_list' %}" method="get">
+        <input class="h-11 w-full rounded-full border border-brand-100 bg-white py-3 pl-5 pr-20 text-sm shadow-sm shadow-brand-900/5 outline-none transition placeholder:text-stone-400 focus:border-brand-300 focus:ring-4 focus:ring-brand-100 lg:h-12 lg:pr-24" type="search" name="q" value="{{ request.GET.q }}" placeholder="Tìm sữa rửa mặt, serum, kem chống nắng...">
+        <button class="absolute right-1.5 top-1.5 inline-flex h-8 items-center rounded-full bg-brand-800 px-4 text-sm font-semibold text-white transition hover:bg-brand-700 lg:h-9 lg:px-5" type="submit">Tìm</button>
+      </form>
+
+      <nav class="flex items-center gap-2 overflow-x-auto pb-1 lg:justify-end lg:pb-0">
+        <a class="whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold text-stone-700 hover:bg-white hover:text-brand-800" href="{% url 'products:product_list' %}">Sản phẩm</a>
+        <a class="whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold text-stone-700 hover:bg-white hover:text-brand-800" href="{% url 'products:best_seller' %}">Best seller</a>
+        <a class="whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold text-stone-700 hover:bg-white hover:text-brand-800" href="{% url 'products:sale_products' %}">Khuyến mãi</a>
+        <a class="cs-btn-primary hidden whitespace-nowrap lg:inline-flex" href="{% url 'pages:contact' %}">Tư vấn</a>
+      </nav>
+    </div>
+
+    <div class="border-t border-brand-100/70 bg-white/60">
+      <div class="cs-container flex min-h-11 items-center gap-2 overflow-x-auto py-2">
+        {% for category in nav_categories %}
+          <a class="whitespace-nowrap rounded-full border border-brand-100 bg-white px-4 py-2 text-sm font-semibold text-brand-800 transition hover:border-brand-300 hover:bg-brand-50" href="{{ category.get_absolute_url }}">{{ category.name }}</a>
+        {% empty %}
+          <span class="text-sm text-stone-500">Thêm danh mục trong Admin để hiển thị menu.</span>
+        {% endfor %}
+      </div>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="border-t border-brand-100 bg-brand-900 text-brand-50">
+    <div class="cs-container grid gap-8 py-10 md:grid-cols-[1.4fr_1fr_1fr] md:py-12">
+      <div>
+        <div class="mb-4 flex items-center gap-3">
+          <img class="h-12 w-12 rounded-full object-cover" src="{% static 'img/logo.png' %}" alt="Chang Store">
+          <div>
+            <h3 class="text-lg font-semibold">Chang Store</h3>
+            <p class="text-sm text-brand-100/80">Korean Cosmetics</p>
+          </div>
+        </div>
+        <p class="max-w-md text-sm leading-6 text-brand-100/80">Mỹ phẩm Hàn Quốc chọn lọc, ưu tiên thông tin rõ ràng để khách hàng dễ xem sản phẩm và liên hệ tư vấn.</p>
+      </div>
+      <div>
+        <h4 class="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-brand-100">Liên hệ</h4>
+        <p class="text-sm text-brand-100/80">Hotline: {{ site_settings.hotline|default:"Đang cập nhật" }}</p>
+        <p class="mt-2 text-sm text-brand-100/80">Email: {{ site_settings.email|default:"Đang cập nhật" }}</p>
+      </div>
+      <div>
+        <h4 class="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-brand-100">Thông tin</h4>
+        <div class="grid gap-2 text-sm text-brand-100/80">
+          <a class="hover:text-white" href="{% url 'pages:about' %}">Giới thiệu</a>
+          <a class="hover:text-white" href="{% url 'pages:policy' %}">Chính sách mua hàng</a>
+          <a class="hover:text-white" href="/admin/">Admin</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

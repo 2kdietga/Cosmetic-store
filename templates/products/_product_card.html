@@ -1,0 +1,32 @@
+{% load static %}
+<article class="group overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm shadow-brand-900/5 transition duration-200 hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-900/10">
+  <a class="relative block aspect-square overflow-hidden bg-brand-50" href="{{ product.get_absolute_url }}">
+    {% if product.cover_image %}
+      <img class="h-full w-full object-cover transition duration-500 group-hover:scale-105" src="{{ product.cover_image.url }}" alt="{{ product.name }}">
+    {% else %}
+      <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-50 to-brand-100">
+        <img class="h-4/5 w-4/5 object-contain opacity-90" src="{% static 'img/logo.png' %}" alt="Chang Store">
+      </div>
+    {% endif %}
+    <div class="absolute left-3 top-3 flex flex-wrap gap-1.5">
+      {% if product.is_best_seller %}<span class="badge border-0 bg-brand-800 px-3 py-3 text-xs font-semibold text-white">Best seller</span>{% endif %}
+      {% if product.is_new_arrival %}<span class="badge border-0 bg-emerald-700 px-3 py-3 text-xs font-semibold text-white">Mới</span>{% endif %}
+      {% if product.has_discount or product.is_on_sale %}<span class="badge border-0 bg-rose-600 px-3 py-3 text-xs font-semibold text-white">Sale</span>{% endif %}
+    </div>
+  </a>
+  <div class="p-4">
+    <p class="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-stone-400">{{ product.brand.name }}</p>
+    <h3 class="line-clamp-2 min-h-12 text-base font-semibold leading-6 text-brand-900">
+      <a href="{{ product.get_absolute_url }}">{{ product.name }}</a>
+    </h3>
+    <div class="mt-4 flex items-end justify-between gap-3">
+      <p class="text-lg font-bold text-brand-700">
+        {{ product.display_price|floatformat:0 }} đ
+        {% if product.has_discount %}
+          <span class="ml-1 block text-sm font-medium text-stone-400 line-through sm:inline">{{ product.price|floatformat:0 }} đ</span>
+        {% endif %}
+      </p>
+      <a class="rounded-full border border-brand-100 px-3 py-2 text-xs font-bold text-brand-800 transition hover:border-brand-300 hover:bg-brand-50" href="{{ product.get_absolute_url }}">Xem</a>
+    </div>
+  </div>
+</article>

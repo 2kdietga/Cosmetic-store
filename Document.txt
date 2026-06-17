@@ -1,0 +1,319 @@
+KE HOACH PHAT TRIEN WEBSITE CHANGSTORE
+Website my pham Han Quoc - giai doan dau tap trung cho khach xem san pham va admin quan tri de dang
+
+1. Dinh huong san pham
+
+1. Xay dung ChangStore la website gioi thieu va ban my pham Han Quoc theo huong chuyen nghiep, de xem, de tim, de quan ly.
+2. Giai doan dau khong can day du thanh toan online hay giao hang tu dong.
+3. Muc tieu dau tien la co mot website de khach hang vao xem san pham, xem gia, xem hinh anh, xem best seller, xem san pham moi va lien he dat mua.
+4. Admin can co khu quan tri rieng de them san pham, sua gia, cap nhat anh, an hien san pham va quan ly danh muc mot cach de dang.
+5. Website phai tao cam giac tin cay, sach se, dung tinh than my pham Han Quoc va phu hop voi khach hang Viet Nam.
+6. Cac tinh nang nang cao nhu thanh toan online, tinh phi giao hang, quan ly van chuyen, tich diem va automation se duoc phat trien sau khi ban dau da on dinh.
+
+2. Muc tieu giai doan 1
+
+7. Tao duoc website ChangStore co giao dien hoan chinh cho khach hang xem san pham.
+8. Co trang chu noi bat cac san pham dang chu y: best seller, san pham moi, dang khuyen mai, combo goi y.
+9. Co trang danh sach san pham de khach co the loc va tim kiem.
+10. Co trang chi tiet san pham hien thi ro anh, gia, cong dung, thanh phan, cach dung va doi tuong phu hop.
+11. Co trang danh muc rieng cho tung nhom san pham nhu sua rua mat, toner, serum, kem duong, kem chong nang, mat na, trang diem.
+12. Co trang thuong hieu neu ChangStore ban nhieu brand Han Quoc khac nhau.
+13. Co nut lien he mua hang qua Zalo, so dien thoai, Facebook hoac form de lai thong tin.
+14. Co admin de quan ly san pham ma khong can sua code.
+15. Co co che danh dau san pham best seller, san pham moi, san pham noi bat va san pham dang khuyen mai.
+16. Co giao dien mobile tot vi khach mua my pham thuong xem bang dien thoai.
+
+3. Pham vi khong lam trong giai doan 1
+
+17. Chua can thanh toan online bang VNPay, MoMo, ZaloPay hay the ngan hang.
+18. Chua can tinh phi giao hang tu dong theo tinh thanh.
+19. Chua can ket noi don vi van chuyen.
+20. Chua can tao he thong diem thuong thanh vien.
+21. Chua can xu ly don hang phuc tap nhu san thuong mai dien tu.
+22. Chua can app mobile rieng.
+23. Chua can chatbot AI hay tu van routine tu dong.
+24. Chua can dong bo voi Shopee, TikTok Shop hay Facebook Shop.
+25. Nhung khi thiet ke database va code, can de san cau truc de sau nay mo rong cac tinh nang tren.
+
+4. Dinh vi thuong hieu ChangStore
+
+26. Ten thuong hieu chinh: ChangStore.
+27. Linh vuc: my pham Han Quoc, cham soc da, lam dep va san pham routine.
+28. Hinh anh thuong hieu: tre, sach, hien dai, dang tin, gan voi skincare Han Quoc.
+29. Thong diep goi y: ChangStore - my pham Han Quoc chon loc cho routine hang ngay.
+30. Gia tri cot loi: san pham ro thong tin, de chon, gia minh bach, tu van than thien.
+31. Khach hang muc tieu: nguoi moi bat dau skincare, hoc sinh sinh vien, nhan vien van phong, nguoi quan tam san pham Han Quoc chinh hang.
+32. Phong cach noi dung: ngan gon, ro rang, de hieu, tranh viet qua ky thuat nhung van co du thong tin quan trong.
+
+5. Cau truc website giai doan 1
+
+33. Trang chu.
+34. Trang tat ca san pham.
+35. Trang danh muc san pham.
+36. Trang thuong hieu.
+37. Trang chi tiet san pham.
+38. Trang best seller.
+39. Trang san pham moi.
+40. Trang khuyen mai.
+41. Trang bai viet tu van.
+42. Trang gioi thieu ChangStore.
+43. Trang lien he.
+44. Trang chinh sach mua hang.
+45. Trang admin dang nhap.
+46. Trang admin tong quan.
+47. Trang admin quan ly san pham.
+48. Trang admin quan ly danh muc.
+49. Trang admin quan ly thuong hieu.
+50. Trang admin quan ly banner va noi dung trang chu.
+
+6. Trang chu ChangStore
+
+51. Dau trang co logo ChangStore, menu danh muc, thanh tim kiem, nut lien he va lien ket mang xa hoi neu can.
+52. Banner chinh gioi thieu chuong trinh noi bat hoac bo suu tap san pham Han Quoc.
+53. Khu vuc best seller hien thi 8 den 12 san pham ban chay hoac duoc admin danh dau.
+54. Khu vuc san pham moi hien thi cac san pham moi nhap.
+55. Khu vuc khuyen mai hien thi san pham dang giam gia.
+56. Khu vuc danh muc pho bien: lam sach, toner, serum, kem duong, chong nang, mat na, trang diem.
+57. Khu vuc thuong hieu noi bat neu co nhieu brand.
+58. Khu vuc combo goi y: routine cho da dau, da kho, da mun, da nhay cam.
+59. Khu vuc bai viet tu van skincare moi nhat.
+60. Footer co thong tin ChangStore, hotline, Zalo, Facebook, chinh sach va dia chi neu co.
+
+7. Trang danh sach san pham
+
+61. Hien thi tat ca san pham dang ban hoac dang gioi thieu.
+62. Moi san pham can co anh dai dien, ten san pham, thuong hieu, gia, gia giam neu co, nhan best seller hoac sale neu co.
+63. Co thanh tim kiem theo ten san pham.
+64. Co bo loc theo danh muc.
+65. Co bo loc theo thuong hieu.
+66. Co bo loc theo khoang gia.
+67. Co bo loc theo loai da: da dau, da kho, da hon hop, da nhay cam, da mun.
+68. Co bo loc theo van de da: duong am, lam sach, tri mun, lam sang, chong lao hoa, phuc hoi, chong nang.
+69. Co bo loc theo trang thai: best seller, san pham moi, dang khuyen mai, con hang.
+70. Co sap xep theo moi nhat, gia thap den cao, gia cao den thap, ten A-Z va san pham noi bat.
+71. Co phan trang hoac tai them de trang khong qua nang.
+
+8. Trang chi tiet san pham
+
+72. Hien thi nhieu anh san pham: anh chinh, anh phu, anh texture, anh hop, anh thong tin neu co.
+73. Hien thi ten san pham ro rang.
+74. Hien thi thuong hieu va danh muc.
+75. Hien thi gia ban va gia khuyen mai neu co.
+76. Hien thi trang thai con hang, sap het hang hoac tam het.
+77. Hien thi nhan best seller, new arrival, sale neu san pham co gan co.
+78. Hien thi mo ta ngan: san pham nay dung de lam gi va phu hop voi ai.
+79. Hien thi cong dung chinh.
+80. Hien thi thanh phan noi bat.
+81. Hien thi cach dung.
+82. Hien thi loai da phu hop.
+83. Hien thi dung tich, xuat xu, han su dung neu co du lieu.
+84. Co nut lien he mua qua Zalo.
+85. Co nut goi dien hoac gui tin nhan.
+86. Co nut them vao danh sach yeu thich neu muon lam som.
+87. Co khu vuc san pham lien quan.
+88. Co khu vuc san pham cung thuong hieu.
+
+9. Best seller, san pham moi va khuyen mai
+
+89. Admin co the danh dau mot san pham la best seller.
+90. Admin co the danh dau mot san pham la san pham noi bat.
+91. San pham moi co the lay theo ngay tao hoac do admin danh dau.
+92. San pham khuyen mai la san pham co gia giam hoac duoc admin gan trang thai sale.
+93. Trang chu can uu tien hien thi best seller truoc vi day la khu vuc tao niem tin.
+94. Trang best seller can co link rieng de khach xem tat ca san pham ban chay.
+95. Trang khuyen mai can co link rieng de khach xem san pham dang sale.
+96. Badge hien thi tren card san pham can ngan gon: Best seller, New, Sale.
+
+10. Chuc nang lien he mua hang giai doan 1
+
+97. Thay vi thanh toan online ngay, giai doan dau dung nut lien he mua hang.
+98. Tren moi trang chi tiet san pham can co nut "Lien he mua hang".
+99. Nut lien he co the mo Zalo, Messenger, Facebook hoac form lien he.
+100. Form lien he nen gom: ho ten, so dien thoai, san pham quan tam, ghi chu.
+101. Admin co the xem danh sach khach de lai thong tin neu xay dung form.
+102. Neu chua lam form trong ban dau, co the dung link Zalo va hotline de xu ly don thu cong.
+103. Khi khach bam lien he, noi dung tin nhan nen co san ten san pham de admin tu van nhanh.
+
+11. Admin giai doan 1
+
+104. Admin can dang nhap bang tai khoan rieng.
+105. Admin dashboard hien thi tong so san pham, so san pham dang hien, so san pham tam an, so san pham sap het hang.
+106. Admin co danh sach san pham dang bang de de quan ly.
+107. Admin co the them san pham moi.
+108. Admin co the sua thong tin san pham.
+109. Admin co the an hien san pham.
+110. Admin co the xoa mem san pham neu khong muon hien thi nua.
+111. Admin co the upload hoac cap nhat anh san pham.
+112. Admin co the sua gia ban va gia khuyen mai.
+113. Admin co the cap nhat so luong ton kho.
+114. Admin co the gan danh muc cho san pham.
+115. Admin co the gan thuong hieu cho san pham.
+116. Admin co the gan co best seller, san pham moi, noi bat, khuyen mai.
+117. Admin co the sua noi dung cong dung, thanh phan, cach dung va loai da phu hop.
+118. Admin co the quan ly danh muc: them, sua, an hien.
+119. Admin co the quan ly thuong hieu: them, sua, logo, mo ta.
+120. Admin co the quan ly banner trang chu.
+121. Admin co the quan ly bai viet tu van neu lam blog ngay tu dau.
+
+12. Du lieu san pham can nhap
+
+122. Ten san pham.
+123. Slug duong dan.
+124. Ma san pham hoac SKU.
+125. Thuong hieu.
+126. Danh muc.
+127. Gia ban.
+128. Gia khuyen mai neu co.
+129. So luong ton kho neu muon hien thi tinh trang hang.
+130. Anh dai dien.
+131. Danh sach anh chi tiet.
+132. Mo ta ngan.
+133. Mo ta chi tiet.
+134. Cong dung chinh.
+135. Thanh phan noi bat.
+136. Cach su dung.
+137. Loai da phu hop.
+138. Van de da phu hop.
+139. Dung tich.
+140. Xuat xu.
+141. Han su dung neu can.
+142. Co best seller.
+143. Co san pham moi.
+144. Co san pham noi bat.
+145. Co khuyen mai.
+146. Trang thai hien thi.
+
+13. Database giai doan 1
+
+147. Bang users de luu tai khoan admin.
+148. Bang products de luu san pham.
+149. Bang product_images de luu anh san pham.
+150. Bang categories de luu danh muc.
+151. Bang brands de luu thuong hieu.
+152. Bang banners de luu banner trang chu.
+153. Bang contact_requests neu co form khach de lai thong tin.
+154. Bang posts neu co blog tu van skincare.
+155. Bang settings neu can luu hotline, Zalo, Facebook, dia chi, email.
+
+14. UX/UI can dat
+
+156. Website phai dep nhung khong duoc roi mat.
+157. Giao dien can uu tien san pham, hinh anh va gia.
+158. Mau sac nen sach, hien dai, phu hop my pham Han Quoc.
+159. Trang chu khong nen qua dai trong ban dau, nhung phai co du best seller, new, sale va danh muc.
+160. Card san pham phai de nhin tren mobile.
+161. Gia va nut lien he phai noi bat.
+162. Anh san pham can dong nhat ty le de giao dien gon.
+163. Bo loc tren mobile can de mo dong.
+164. Admin can thuc dung, khong can trang tri nhieu.
+165. Cac form admin can ro label, de nhap, de sua va co thong bao thanh cong/loi.
+
+15. Cong nghe de xuat
+
+166. Frontend nen dung Next.js hoac React de xay dung giao dien hien dai.
+167. Neu can SEO tot, nen uu tien Next.js.
+168. Backend co the dung Node.js, NestJS, Laravel hoac Django.
+169. Database co the dung PostgreSQL hoac MySQL.
+170. Anh san pham nen luu bang Cloudinary, S3 hoac luu local tam thoi neu la ban thu nghiem.
+171. Admin co the dung giao dien rieng trong cung project hoac tach rieng sau nay.
+172. Ban dau co the trien khai len Vercel, Render, Railway hoac VPS tuy cong nghe duoc chon.
+
+16. Thu tu phat trien giai doan 1
+
+173. Chot sitemap cua ChangStore.
+174. Chot danh muc san pham ban dau.
+175. Chot danh sach thuong hieu ban dau.
+176. Chot du lieu can co cho mot san pham.
+177. Thiet ke database ban dau.
+178. Tao project frontend va backend.
+179. Lam layout chinh: header, menu, footer, responsive.
+180. Lam trang chu voi banner, best seller, san pham moi, khuyen mai.
+181. Lam trang danh sach san pham.
+182. Lam bo loc va sap xep san pham.
+183. Lam trang chi tiet san pham.
+184. Lam nut lien he mua hang.
+185. Lam trang best seller.
+186. Lam trang san pham moi.
+187. Lam trang khuyen mai.
+188. Lam trang danh muc.
+189. Lam trang thuong hieu.
+190. Lam trang gioi thieu va lien he.
+191. Lam man hinh dang nhap admin.
+192. Lam dashboard admin.
+193. Lam CRUD danh muc.
+194. Lam CRUD thuong hieu.
+195. Lam CRUD san pham.
+196. Lam upload anh san pham.
+197. Lam chuc nang gan best seller, new, featured, sale.
+198. Lam quan ly banner trang chu.
+199. Nhap du lieu mau khoang 20 den 30 san pham.
+200. Kiem thu giao dien mobile.
+201. Kiem thu viec tim kiem, loc, sap xep.
+202. Kiem thu admin them sua an hien san pham.
+203. Kiem thu nut lien he mua hang.
+204. Toi uu toc do tai anh.
+205. Trien khai ban demo noi bo.
+206. Sua loi theo feedback.
+207. Trien khai ban dau cho khach xem that.
+
+17. Giai doan 2 - nang cap don hang co ban
+
+208. Them gio hang de khach chon nhieu san pham truoc khi lien he.
+209. Them form dat hang co ban: ho ten, so dien thoai, dia chi, san pham, ghi chu.
+210. Tao ma don hang noi bo.
+211. Admin xem danh sach don hang.
+212. Admin cap nhat trang thai don: moi, da lien he, dang chuan bi, da giao, da huy.
+213. Gui email hoac thong bao xac nhan don hang neu can.
+214. Luu lich su khach hang da mua.
+215. Them trang tra cuu don hang bang so dien thoai hoac ma don.
+
+18. Giai doan 3 - thanh toan va giao hang
+
+216. Tich hop thanh toan COD truoc neu chua co.
+217. Tich hop chuyen khoan QR.
+218. Tich hop cong thanh toan nhu VNPay, MoMo hoac ZaloPay khi can.
+219. Them tinh phi giao hang theo khu vuc.
+220. Them cau hinh mien phi ship theo gia tri don hang.
+221. Ket noi don vi van chuyen neu quy mo don hang tang.
+222. Tao trang theo doi don hang chi tiet hon.
+223. Them hoa don hoac phieu dong goi neu can.
+
+19. Giai doan 4 - marketing va giu chan khach hang
+
+224. Them ma giam gia.
+225. Them wishlist.
+226. Them danh gia san pham.
+227. Them bai viet SEO chuyen sau ve skincare Han Quoc.
+228. Them combo routine theo loai da.
+229. Them goi y san pham lien quan.
+230. Them email marketing hoac SMS cham soc khach.
+231. Them tich diem thanh vien.
+232. Them chuong trinh sinh nhat khach hang.
+233. Them bao cao doanh thu va san pham ban chay.
+
+20. Tieu chi hoan thanh giai doan 1
+
+234. Khach hang co the vao ChangStore va xem san pham de dang tren dien thoai.
+235. Khach co the tim san pham theo ten, danh muc, thuong hieu va nhu cau.
+236. Khach co the xem best seller, san pham moi va san pham khuyen mai.
+237. Khach co the xem chi tiet san pham du thong tin de quyet dinh lien he mua.
+238. Khach co the lien he ChangStore nhanh qua Zalo, Facebook, hotline hoac form.
+239. Admin co the them va sua san pham khong can lap trinh vien.
+240. Admin co the quan ly danh muc, thuong hieu, banner va trang thai hien thi.
+241. Admin co the danh dau san pham best seller, new, featured va sale.
+242. Website chay on dinh, khong loi lon tren mobile va desktop.
+243. Cau truc code va database co the mo rong de lam thanh toan, giao hang va don hang trong cac giai doan sau.
+
+21. Viec nen lam ngay tiep theo
+
+244. Chot logo va mau sac chinh cua ChangStore.
+245. Chot 6 danh muc dau tien.
+246. Chot 5 den 10 thuong hieu dau tien.
+247. Lap file danh sach 20 den 30 san pham mau.
+248. Chuan bi anh san pham cung mot ty le.
+249. Chot cong nghe frontend, backend va database.
+250. Ve wireframe cho trang chu, danh sach san pham, chi tiet san pham va admin san pham.
+251. Bat dau xay dung giao dien khach hang truoc.
+252. Sau khi giao dien khach hang on dinh, xay dung admin quan tri.
+253. Sau khi admin quan tri on dinh, nhap du lieu that.
+254. Sau khi giai doan 1 chay duoc, moi tiep tuc sang gio hang, don hang, thanh toan va giao hang.
